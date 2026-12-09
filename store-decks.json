@@ -3742,18 +3742,18 @@
       "why": "One-mana kill whenever anything has died this turn, which is easy here."
      },
      {
-      "name": "Undying Malice",
-      "qty": 1,
-      "sid": "97b3cf11-e352-4ee1-8c03-13898f576ef9",
-      "role": "other",
-      "why": "Protects a key creature or doubles an edict creature's trigger."
-     },
-     {
       "name": "Unearth",
       "qty": 1,
       "sid": "b62abd0c-ec3e-45d7-989d-da269812aeef",
       "role": "other",
       "why": "Brings back Mahadi or any of our cheap creatures, or cycles away."
+     },
+     {
+      "name": "Victimize",
+      "qty": 1,
+      "sid": "ee008d81-df28-49a8-917d-44f66527e469",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Village Rites",
