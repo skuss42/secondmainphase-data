@@ -166,6 +166,13 @@
       "why": "Draws off nearly every token and creature this deck makes."
      },
      {
+      "name": "Emmara Tandris",
+      "qty": 1,
+      "sid": "7d415858-5f7d-406c-bb30-b4c48ebaad08",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Esika's Chariot",
       "qty": 1,
       "sid": "1f2514c2-c0c7-44f3-ab9d-48b227f039db",
@@ -626,13 +633,6 @@
       "sid": "34ea44f2-cb2f-4b86-83fc-fe507f05bb9d",
       "role": "populate",
       "why": "Repeatable populate plus lots of lifegain from 4/4 bodies."
-     },
-     {
-      "name": "Vitu-Ghazi Guildmage",
-      "qty": 1,
-      "sid": "275a3199-1297-4281-a95c-374bcdc198ce",
-      "role": "populate",
-      "why": "A cheap body that turns spare mana into tokens and populates."
      },
      {
       "name": "Wayfaring Temple",
