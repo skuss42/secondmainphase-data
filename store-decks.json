@@ -3357,6 +3357,13 @@
       "why": "Fixes colours, then sacrifices for a card when the game goes long."
      },
      {
+      "name": "Corrupted Conviction",
+      "qty": 1,
+      "sid": "8046f892-3317-4ef7-9cf7-97b9060540c8",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Costly Plunder",
       "qty": 1,
       "sid": "c3f1f41e-98fc-4f6b-b287-c8899dff8ab0",
@@ -3383,13 +3390,6 @@
       "sid": "ed01650e-4eb5-4884-9cc6-947b0e20dd3c",
       "role": "draw",
       "why": "Sacrifice a Treasure or creature, draw two and get a Treasure back."
-     },
-     {
-      "name": "Demand Answers",
-      "qty": 1,
-      "sid": "eca092fc-7c67-4a73-989e-5297bbaaea76",
-      "role": "other",
-      "why": ""
      },
      {
       "name": "Demon's Disciple",
