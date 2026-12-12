@@ -658,7 +658,7 @@
    "commander_sid": "d0825bcd-8cf8-498a-a61e-406f136e1f3f",
    "bracket": "2",
    "price": "69.99",
-   "status": "available",
+   "status": "being_rebuilt",
    "sold": 3
   },
   {
@@ -3469,13 +3469,6 @@
       "why": "Two-mana rock that nearly always makes a colour we need."
      },
      {
-      "name": "Fire Diamond",
-      "qty": 1,
-      "sid": "3f65f1fa-4196-40ba-8ca3-e68560fef392",
-      "role": "ramp",
-      "why": "Simple red ramp rock."
-     },
-     {
       "name": "Fleshbag Marauder",
       "qty": 1,
       "sid": "9eb8ea7b-dfac-47bf-b608-efd54e4fe0f1",
@@ -3628,6 +3621,13 @@
       "sid": "26f7e55d-d4c9-4755-ab87-a592ba3fb64f",
       "role": "land",
       "why": "Reliable dual land for both colours."
+     },
+     {
+      "name": "Rakdos Locket",
+      "qty": 1,
+      "sid": "ae74a4a0-b95b-4ddd-80df-cbec1c469025",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Rakdos Signet",
@@ -3986,13 +3986,6 @@
       "why": "Kills small creatures, hits face or smashes artifacts."
      },
      {
-      "name": "Fire Diamond",
-      "qty": 1,
-      "sid": "3f65f1fa-4196-40ba-8ca3-e68560fef392",
-      "role": "ramp",
-      "why": "Two-mana rock that helps hit Krenko on turn three."
-     },
-     {
       "name": "Forgotten Cave",
       "qty": 1,
       "sid": "9d41b5e4-6b9a-419a-ba49-611c4699eda2",
@@ -4012,13 +4005,6 @@
       "sid": "5028bb39-7f90-4b7e-96a1-060cf55fb763",
       "role": "synergy",
       "why": "One-drop that stops key blockers."
-     },
-     {
-      "name": "Gempalm Incinerator",
-      "qty": 1,
-      "sid": "909ac95c-ee41-482c-8b4d-196fe0d5b3c1",
-      "role": "removal",
-      "why": "Cycles for a card and deals damage equal to your goblin count."
      },
      {
       "name": "Goblin Arsonist",
@@ -4049,11 +4035,11 @@
       "why": "Turns a spare token into five damage."
      },
      {
-      "name": "Goblin Oriflamme",
+      "name": "Goblin Matron",
       "qty": 1,
-      "sid": "0259e4d8-849b-468e-a902-aa1d7f2d5b6a",
-      "role": "synergy",
-      "why": "Cheap anthem for attacking tokens."
+      "sid": "8ee0fdd4-1fb5-4160-b408-2c51ef4f85d0",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Goblin Ringleader",
@@ -4063,11 +4049,11 @@
       "why": "Hasty goblin that refills your hand with goblins."
      },
      {
-      "name": "Goblin War Party",
+      "name": "Goblin War Drums",
       "qty": 1,
-      "sid": "2b4155d1-0a87-4d2c-a1a0-06b2553eaae4",
-      "role": "token maker",
-      "why": "Three goblins, a hasty pump, or both late."
+      "sid": "6d18b250-cbfb-4248-96c6-c1b36f8299b8",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Goblin Warchief",
@@ -4217,6 +4203,13 @@
       "why": "Steady card advantage, or pings when tokens die."
      },
      {
+      "name": "Patchwork Banner",
+      "qty": 1,
+      "sid": "537ea7e7-e8e8-4736-bdd9-1085f1a7c259",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Path of Ancestry",
       "qty": 1,
       "sid": "ff6415d9-14fb-4a58-aa86-bf2063037684",
@@ -4322,13 +4315,6 @@
       "why": "Instant-speed card filtering."
      },
      {
-      "name": "Torch Courier",
-      "qty": 1,
-      "sid": "d4c9fc8c-e68f-4636-84b8-877f6ec04b09",
-      "role": "synergy",
-      "why": "Sacrifice to give Krenko haste immediately."
-     },
-     {
       "name": "Tormenting Voice",
       "qty": 1,
       "sid": "25af9ac1-a03b-4be7-b726-fb66427b1caa",
@@ -4343,6 +4329,13 @@
       "why": "Instant pump that ends games with a wide board."
      },
      {
+      "name": "Tyrant's Familiar",
+      "qty": 1,
+      "sid": "08076c82-edb6-4c3c-abda-3d3ad7bdd78f",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Volley Veteran",
       "qty": 1,
       "sid": "7fc914fe-e699-4a21-aa09-f3573d020b87",
@@ -4355,6 +4348,13 @@
       "sid": "ef1f727a-79d3-42a6-aa20-fa55499a4979",
       "role": "ramp",
       "why": "Cheap land ramp that thins the deck."
+     },
+     {
+      "name": "You See a Pair of Goblins",
+      "qty": 1,
+      "sid": "b69e7200-96ea-4455-83cc-0a497d56efe5",
+      "role": "other",
+      "why": ""
      }
     ],
     "card_count": 100
