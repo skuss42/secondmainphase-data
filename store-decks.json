@@ -1643,6 +1643,13 @@
       "why": "Eight flying deathtouch Insects in one card."
      },
      {
+      "name": "Hydra Broodmaster",
+      "qty": 1,
+      "sid": "5b11bb5a-66e3-4dc6-9df4-e1683c57e488",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Idol of Oblivion",
       "qty": 1,
       "sid": "daed8456-011e-44e2-b180-6a8a75089257",
@@ -1879,13 +1886,6 @@
       "sid": "58f4384e-9aca-4533-8714-3dcaf709dee3",
       "role": "Land",
       "why": "Makes a big Fractal unblockable."
-     },
-     {
-      "name": "Scavenging Ooze",
-      "qty": 1,
-      "sid": "67d93e17-13fd-4cf5-a53c-a7b6c57a8351",
-      "role": "Utility",
-      "why": "Graveyard hate that grows into a real threat."
      },
      {
       "name": "Second Harvest",
