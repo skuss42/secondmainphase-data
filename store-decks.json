@@ -1079,6 +1079,13 @@
       "why": "Kills any creature regardless of size. It's the second most popular card for this commander."
      },
      {
+      "name": "Overseer of the Damned",
+      "qty": 1,
+      "sid": "0a1a06a4-af73-43e3-a2cd-3a2f0f9b18f0",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Path of Ancestry",
       "qty": 1,
       "sid": "f30552a5-db59-4164-bbd2-44bf7ae1e91e",
@@ -1105,13 +1112,6 @@
       "sid": "d73612fe-8992-4650-a7e3-c7b662da6a03",
       "role": "recursion",
       "why": "Returns two creatures to hand after a wipe."
-     },
-     {
-      "name": "Ravenous Chupacabra",
-      "qty": 1,
-      "sid": "02551196-ecea-472f-9547-3c9658d0489e",
-      "role": "removal",
-      "why": "Kills a creature and leaves a body behind. It is also a great target for Relm's Sketching and the reanimation spells."
      },
      {
       "name": "Reliquary Tower",
