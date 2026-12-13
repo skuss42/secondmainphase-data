@@ -2095,6 +2095,13 @@
       "why": "Answers fliers that block or race you, plus artifacts and enchantments."
      },
      {
+      "name": "Bushwhack",
+      "qty": 1,
+      "sid": "03ebdb36-55e0-49dd-a514-785fbeb4ae19",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Centaur Courser",
       "qty": 1,
       "sid": "44a5f7db-ea4e-4af5-9d4a-0335db6ea0e9",
@@ -2228,6 +2235,13 @@
       "why": "A 5/5 for five that becomes a 6/6 and draws cards off Garruk's Packleader and Elemental Bond."
      },
      {
+      "name": "Hardened Scales",
+      "qty": 1,
+      "sid": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Harmonize",
       "qty": 1,
       "sid": "bb163285-dabe-448b-a82b-86a828d5bd93",
@@ -2240,13 +2254,6 @@
       "sid": "bcdc68c9-f5f3-4c5b-80df-85508cf15f84",
       "role": "creature",
       "why": "A 3/3 for three, more vanilla density for Ruxa."
-     },
-     {
-      "name": "Heraldic Banner",
-      "qty": 1,
-      "sid": "743ea709-dbb3-4db8-a2ce-544f47eb6339",
-      "role": "ramp",
-      "why": "Gives mana plus +1/+0 to green creatures without granting abilities, so vanillas stay vanilla."
      },
      {
       "name": "Hero's Blade",
@@ -2268,13 +2275,6 @@
       "sid": "e4044a9f-43bd-4c32-9d53-29a27ad9be80",
       "role": "draw",
       "why": "Ruxa lets a vanilla deal its damage to a player even when blocked, so this reliably draws a big handful."
-     },
-     {
-      "name": "Inscription of Abundance",
-      "qty": 1,
-      "sid": "fcd2e01e-a143-4b62-8b01-d253fb35c590",
-      "role": "removal",
-      "why": "A fight spell that can also add counters or gain life when kicked."
      },
      {
       "name": "Khalni Ambush // Khalni Territory",
@@ -2310,6 +2310,13 @@
       "sid": "01c6f877-6b00-4d57-8a88-36cd3b16edbc",
       "role": "ramp",
       "why": "Turn-one mana dork toward a turn-three Ruxa."
+     },
+     {
+      "name": "Moss Diamond",
+      "qty": 1,
+      "sid": "96fcae3a-d58c-4832-8280-3f65b5dfd853",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Mosswort Bridge",
@@ -2359,13 +2366,6 @@
       "sid": "20471a3b-90f9-4463-9b43-fc7b9b28f5d1",
       "role": "creature",
       "why": "A sturdy 4/2 for three that grows to 5/3."
-     },
-     {
-      "name": "Paradox Zone",
-      "qty": 1,
-      "sid": "b1116eb3-4d16-4404-b29d-7d96d7eaa703",
-      "role": "payoff",
-      "why": "Makes growing Fractal tokens. Counters are not abilities, so Ruxa pumps them."
      },
      {
       "name": "Primal Might",
@@ -2538,7 +2538,7 @@
    "commander_sid": "e07b8142-6a49-46e7-b862-41f89a59b894",
    "bracket": "2",
    "price": "52.99",
-   "status": "being_rebuilt",
+   "status": "available",
    "sold": 0
   },
   {
@@ -2721,13 +2721,6 @@
       "sid": "6f432741-54b3-499e-9809-5a670433a297",
       "role": "ramp",
       "why": "Mana now, and later you can sacrifice it to draw a card and grow Juri."
-     },
-     {
-      "name": "Corrupted Conviction",
-      "qty": 1,
-      "sid": "8046f892-3317-4ef7-9cf7-97b9060540c8",
-      "role": "other",
-      "why": ""
      },
      {
       "name": "Costly Plunder",
@@ -3024,6 +3017,13 @@
       "why": "Lets a big Juri hit anything without dying."
      },
      {
+      "name": "Sticky Fingers",
+      "qty": 1,
+      "sid": "3678fa3d-d41f-4b7a-b25e-6fc5f78876c7",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Storm-Kiln Artist",
       "qty": 1,
       "sid": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5",
@@ -3094,13 +3094,6 @@
       "why": "Dual land that can be sacrificed late for a card."
      },
      {
-      "name": "Underworld Dreams",
-      "qty": 1,
-      "sid": "5f252826-d2bd-4e25-a500-423a727a7e9e",
-      "role": "draw",
-      "why": "Pings opponents every time they draw, adding steady pressure alongside the drain creatures."
-     },
-     {
       "name": "Undying Malice",
       "qty": 1,
       "sid": "97b3cf11-e352-4ee1-8c03-13898f576ef9",
@@ -3108,11 +3101,11 @@
       "why": "Juri dies, deals damage, then comes right back."
      },
      {
-      "name": "Unleash Fury",
+      "name": "Unexpected Windfall",
       "qty": 1,
-      "sid": "e854e6a3-8684-43fa-9560-ef4c3b62c935",
+      "sid": "bae6a5fb-39f5-4cf8-85f7-661cb4570507",
       "role": "other",
-      "why": "Doubles Juri's power right before a Fling or an attack."
+      "why": ""
      },
      {
       "name": "Vampiric Rites",
@@ -3127,6 +3120,13 @@
       "sid": "bd0c12dd-f138-45c0-9614-d83a1d8e8399",
       "role": "other",
       "why": "Two-mana drainer that triggers on its own death too."
+     },
+     {
+      "name": "Victimize",
+      "qty": 1,
+      "sid": "ee008d81-df28-49a8-917d-44f66527e469",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Village Rites",
@@ -3166,7 +3166,7 @@
    "commander_sid": "5006eae5-3b77-45ab-a907-f5094b2eaf1f",
    "bracket": "2",
    "price": "63.99",
-   "status": "being_rebuilt",
+   "status": "available",
    "sold": 0
   },
   {
@@ -3609,13 +3609,6 @@
       "why": "Two mana from one land drop, which helps cast Mahadi and a sacrifice spell in the same turn."
      },
      {
-      "name": "Rakdos Charm",
-      "qty": 1,
-      "sid": "875fa08c-cb66-4230-a380-0123260aac74",
-      "role": "removal",
-      "why": "Answers artifacts or graveyard decks, and can punish wide boards."
-     },
-     {
       "name": "Rakdos Guildgate",
       "qty": 1,
       "sid": "26f7e55d-d4c9-4755-ab87-a592ba3fb64f",
@@ -3747,6 +3740,13 @@
       "sid": "b62abd0c-ec3e-45d7-989d-da269812aeef",
       "role": "other",
       "why": "Brings back Mahadi or any of our cheap creatures, or cycles away."
+     },
+     {
+      "name": "Vandalblast",
+      "qty": 1,
+      "sid": "71067239-d46f-4201-a91c-6aa4c41fa8b1",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Victimize",
@@ -4581,13 +4581,6 @@
       "why": "Kills a creature, enchantment or planeswalker for two mana."
      },
      {
-      "name": "Ghostly Flicker",
-      "qty": 1,
-      "sid": "f0a44373-0c50-4e14-a7c6-0de66796b81e",
-      "role": "synergy",
-      "why": "Blinks two Vehicles or Auracite to retrigger Tails and enter effects."
-     },
-     {
       "name": "Glacial Fortress",
       "qty": 1,
       "sid": "9f303a30-e3d9-4b31-aa67-608a627fc6ff",
@@ -4684,6 +4677,13 @@
       "sid": "026c499d-3d5b-4f65-a824-f78f146b82ef",
       "role": "protection",
       "why": "Cheap counter for opposing wipes and removal."
+     },
+     {
+      "name": "Organic Extinction",
+      "qty": 1,
+      "sid": "daaa7b7e-76fc-47a0-a58d-1169be1aa335",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Ornithopter",
@@ -5081,6 +5081,13 @@
       "why": "Cheap legend and a way to sacrifice a creature in response to removal."
      },
      {
+      "name": "Blood Artist",
+      "qty": 1,
+      "sid": "b5275d76-2947-4219-be21-614c7421614a",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Caves of Koilos",
       "qty": 1,
       "sid": "ca814c7c-9908-4727-b556-3f85bfd653ca",
@@ -5214,13 +5221,6 @@
       "why": "Cheap instant creature kill."
      },
      {
-      "name": "Haliya, Guided by Light",
-      "qty": 1,
-      "sid": "6f7c63ae-5df3-410f-8643-b8c69133ca9d",
-      "role": "creature / draw",
-      "why": "Gains life as our creatures and artifacts arrive and turns that life into cards."
-     },
-     {
       "name": "Heroes' Podium",
       "qty": 1,
       "sid": "a3cb14f9-343c-4672-b4ee-db7f1d1a98ff",
@@ -5303,6 +5303,13 @@
       "sid": "85ae1a74-cbff-4d36-bfee-d1b6494114b4",
       "role": "land",
       "why": "Late-game card advantage for historic cards."
+     },
+     {
+      "name": "Morbid Opportunist",
+      "qty": 1,
+      "sid": "08838865-a9b6-4323-96a2-0d3a7aba9d3d",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Mortify",
@@ -5499,13 +5506,6 @@
       "sid": "ed55827d-1d72-4884-8a4f-fe7acbedab2c",
       "role": "removal",
       "why": "One-mana exile for any creature, and a white spell trigger."
-     },
-     {
-      "name": "Syr Konrad, the Grim",
-      "qty": 1,
-      "sid": "b945f8c2-acfc-4622-8e96-993921d58995",
-      "role": "creature",
-      "why": "Legendary knight that drains opponents as creatures die on either side."
      },
      {
       "name": "Tainted Field",
