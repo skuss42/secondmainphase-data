@@ -173,13 +173,6 @@
       "why": ""
      },
      {
-      "name": "Esika's Chariot",
-      "qty": 1,
-      "sid": "1f2514c2-c0c7-44f3-ab9d-48b227f039db",
-      "role": "token maker",
-      "why": "Two Cats up front, then it copies a token every time it attacks."
-     },
-     {
       "name": "Eternal Witness",
       "qty": 1,
       "sid": "223d3782-f530-4efb-a0fd-088534b4d545",
@@ -278,13 +271,6 @@
       "why": "Gives every token trample and draws a card when it lands."
      },
      {
-      "name": "Garruk, Primal Hunter",
-      "qty": 1,
-      "sid": "a6274dbf-f541-4b7b-a3dc-302197a4410e",
-      "role": "draw",
-      "why": "Makes 3/3 Beasts to populate, or cashes in a big token for a handful of cards."
-     },
-     {
       "name": "Generous Gift",
       "qty": 1,
       "sid": "18c2efbd-fac9-471b-98e2-a162704b193c",
@@ -348,13 +334,6 @@
       "why": "Destroys every nontoken creature while your token army survives. Convoke makes it cheap."
      },
      {
-      "name": "Idol of Oblivion",
-      "qty": 1,
-      "sid": "daed8456-011e-44e2-b180-6a8a75089257",
-      "role": "draw",
-      "why": "Draws a card on any turn you make a token, which is almost every turn here."
-     },
-     {
       "name": "Intangible Virtue",
       "qty": 1,
       "sid": "0dd21f5e-d284-4072-87b9-7f0e6140fe60",
@@ -383,6 +362,13 @@
       "why": "Cheap burn for early utility creatures, or a finishing point of reach."
      },
      {
+      "name": "Lightning Greaves",
+      "qty": 1,
+      "sid": "659ef698-96ea-4fa9-b63c-0da93a2d1e78",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Llanowar Elves",
       "qty": 1,
       "sid": "01c6f877-6b00-4d57-8a88-36cd3b16edbc",
@@ -402,6 +388,13 @@
       "sid": "bf67358d-e26d-461c-ab12-9626e311c5b1",
       "role": "anthem",
       "why": "Turns a wide board of tokens into a lethal attack with spare mana."
+     },
+     {
+      "name": "Momentous Fall",
+      "qty": 1,
+      "sid": "91a6f558-a754-4437-8328-00a6ca47f9b5",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Mountain",
@@ -551,6 +544,13 @@
       "why": "Populated copies share creature types, so a herd of Rhinos pumps each other."
      },
      {
+      "name": "Skullclamp",
+      "qty": 1,
+      "sid": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Sol Ring",
       "qty": 1,
       "sid": "8fb860f9-3729-436e-adfb-c98c2a389d5d",
@@ -658,7 +658,7 @@
    "commander_sid": "d0825bcd-8cf8-498a-a61e-406f136e1f3f",
    "bracket": "2",
    "price": "69.99",
-   "status": "being_rebuilt",
+   "status": "available",
    "sold": 3
   },
   {
