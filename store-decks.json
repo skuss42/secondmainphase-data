@@ -1426,13 +1426,6 @@
       "why": "Stops a big attack and leaves you with twice the Spiders."
      },
      {
-      "name": "Arasta of the Endless Web",
-      "qty": 1,
-      "sid": "95a87b4e-f0ea-457c-9517-4acf313c4ca6",
-      "role": "Token engine",
-      "why": "Two Spider blockers whenever an opponent casts an instant or sorcery."
-     },
-     {
       "name": "Arcane Signet",
       "qty": 1,
       "sid": "1486170d-4ad3-4318-bf72-f948617d567f",
@@ -1515,6 +1508,13 @@
       "sid": "12753691-00b2-40d5-afc3-7af42ee27c38",
       "role": "Removal",
       "why": "Turns several threats into Boars at once."
+     },
+     {
+      "name": "Deekah, Fractal Theorist",
+      "qty": 1,
+      "sid": "186e15a7-d97e-40df-adaa-96d9bd64f3ca",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Dreamroot Cascade",
