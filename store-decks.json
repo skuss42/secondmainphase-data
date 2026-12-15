@@ -960,13 +960,6 @@
       "why": "Kills a creature or a planeswalker at instant speed."
      },
      {
-      "name": "Hostage Taker",
-      "qty": 1,
-      "sid": "04d0e3f2-04cb-4775-947e-3c92e61b8fac",
-      "role": "removal",
-      "why": "Steals a creature or artifact and lets you cast it."
-     },
-     {
       "name": "Il Mheg Pixie",
       "qty": 1,
       "sid": "ae612312-3a8e-495f-8730-deaaf7505ca1",
@@ -1245,6 +1238,13 @@
       "sid": "da8ac93d-3377-4768-8152-d988a090de2a",
       "role": "protection",
       "why": "Hexproof and haste for Sephiroth so he attacks the turn he lands."
+     },
+     {
+      "name": "Syr Konrad, the Grim",
+      "qty": 1,
+      "sid": "443a4eac-f972-4027-aed4-552d4edc2ce1",
+      "role": "threat",
+      "why": "Pings each opponent whenever a creature dies, so every wipe turns into damage."
      },
      {
       "name": "Talisman of Dominance",
@@ -2940,6 +2940,13 @@
       "why": "One-mana fodder that keeps coming back."
      },
      {
+      "name": "Phyrexian Arena",
+      "qty": 1,
+      "sid": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Pitiless Plunderer",
       "qty": 1,
       "sid": "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
@@ -3106,13 +3113,6 @@
       "sid": "bae6a5fb-39f5-4cf8-85f7-661cb4570507",
       "role": "other",
       "why": ""
-     },
-     {
-      "name": "Vampiric Rites",
-      "qty": 1,
-      "sid": "6854dc06-4845-4201-958b-2fdad3f7b64a",
-      "role": "draw",
-      "why": "Repeatable sacrifice outlet that draws cards and gains life at instant speed."
      },
      {
       "name": "Vengeful Bloodwitch",
@@ -4595,13 +4595,6 @@
       "why": "Checkland dual."
      },
      {
-      "name": "Gold Myr",
-      "qty": 1,
-      "sid": "fa9b4040-ab49-476b-b101-5ef2b1824e10",
-      "role": "ramp",
-      "why": "Mana creature and spare crew member."
-     },
-     {
       "name": "Inspiring Overseer",
       "qty": 1,
       "sid": "c3e9aa54-e5d5-4cbb-9d2a-263b9eba398f",
@@ -4964,6 +4957,13 @@
       "sid": "b37ae778-3711-4e9e-a7ba-a1cf42f8f43c",
       "role": "protection",
       "why": "Instant indestructible for crewed Vehicles and crew."
+     },
+     {
+      "name": "Vedalken Engineer",
+      "qty": 1,
+      "sid": "2c3bbbe9-91a3-4da5-a1b4-6aed4bd684de",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Welcoming Vampire",
