@@ -4455,6 +4455,13 @@
       "why": "Two-mana rock for both colours."
      },
      {
+      "name": "Archmage Emeritus",
+      "qty": 1,
+      "sid": "dd547601-d650-4a02-a3a4-890bcef03a7c",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Austere Command",
       "qty": 1,
       "sid": "93e3dbd9-20f6-47a2-8246-c260b2ead9dc",
@@ -4959,13 +4966,6 @@
       "why": "Instant indestructible for crewed Vehicles and crew."
      },
      {
-      "name": "Wall of Omens",
-      "qty": 1,
-      "sid": "3d134bb2-17ec-4e65-976e-f06fa983f3fb",
-      "role": "draw",
-      "why": "Draws a card and blocks early. A defender can still crew."
-     },
-     {
       "name": "Welcoming Vampire",
       "qty": 1,
       "sid": "35a69bb5-b8e6-4558-9563-10c7a3662f93",
@@ -5235,6 +5235,13 @@
       "why": "Untaps by tapping a legendary permanent, which we have plenty of."
      },
      {
+      "name": "Insatiable Avarice",
+      "qty": 1,
+      "sid": "a108b0e4-1b43-4659-9e91-facb0bd57ebb",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Isolated Chapel",
       "qty": 1,
       "sid": "8ca61142-d0ed-42cb-9a51-0e44151f2b44",
@@ -5324,13 +5331,6 @@
       "sid": "c34f88d7-15a1-434f-88d7-3d4fcf406d54",
       "role": "draw",
       "why": "Turns a doomed legend into three cards."
-     },
-     {
-      "name": "Night's Whisper",
-      "qty": 1,
-      "sid": "47dfd4bd-a7a0-40bd-80e8-16c5ddd91091",
-      "role": "draw",
-      "why": "Two cards for two mana and a black trigger."
      },
      {
       "name": "Odric, Lunarch Marshal",
