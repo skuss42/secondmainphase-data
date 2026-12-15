@@ -1650,13 +1650,6 @@
       "why": ""
      },
      {
-      "name": "Idol of Oblivion",
-      "qty": 1,
-      "sid": "daed8456-011e-44e2-b180-6a8a75089257",
-      "role": "Draw",
-      "why": "Draws a card on any turn you make tokens, and late on makes two 10/10s with the twins."
-     },
-     {
       "name": "Imperious Perfect",
       "qty": 1,
       "sid": "4ef8940a-d1d9-460e-9949-89bb30f9e6d6",
@@ -1928,6 +1921,13 @@
       "sid": "4cb9a0b9-ddc8-4cdc-b352-0289c66f6fed",
       "role": "Ramp",
       "why": "Fixes both colours and fuels the expensive token spells."
+     },
+     {
+      "name": "Skullclamp",
+      "qty": 1,
+      "sid": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Sol Ring",
