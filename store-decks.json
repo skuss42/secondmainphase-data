@@ -3532,13 +3532,6 @@
       "why": "Makes a flying Thopter each turn while Mahadi is out, free fodder."
      },
      {
-      "name": "Marionette Apprentice",
-      "qty": 1,
-      "sid": "d16f8670-f038-400a-83e7-a53a7f8c47ac",
-      "role": "other",
-      "why": "Drains each opponent whenever our creatures or artifacts die, and Treasures count."
-     },
-     {
       "name": "Mind Stone",
       "qty": 1,
       "sid": "ad881aa0-decc-447b-8c8a-983546a9a55a",
@@ -3677,6 +3670,13 @@
       "sid": "cc91d8b8-ed18-45bf-a9e0-2f6afe6dd23c",
       "role": "ramp",
       "why": "Fetches a land, then draws a card when it dies, and we want it to die."
+     },
+     {
+      "name": "Stitcher's Supplier",
+      "qty": 1,
+      "sid": "2edcde06-b326-476e-884d-770187c785fe",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Supernatural Stamina",
@@ -5221,6 +5221,13 @@
       "why": "Cheap instant creature kill."
      },
      {
+      "name": "Great Hall of the Citadel",
+      "qty": 1,
+      "sid": "219c7b57-b62b-42d1-85d9-4b57624a3f54",
+      "role": "land",
+      "why": ""
+     },
+     {
       "name": "Heroes' Podium",
       "qty": 1,
       "sid": "a3cb14f9-343c-4672-b4ee-db7f1d1a98ff",
@@ -5576,13 +5583,6 @@
       "sid": "e12573fe-aee3-49db-93e2-d00972cbb3b1",
       "role": "removal",
       "why": "Two-mana exile for single-coloured threats, with both triggers."
-     },
-     {
-      "name": "Vault of the Archangel",
-      "qty": 1,
-      "sid": "03a91bc2-bf45-45f3-8a14-911b6148720b",
-      "role": "land",
-      "why": "Gives the team deathtouch and lifelink in combat."
      },
      {
       "name": "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal",
