@@ -3371,13 +3371,6 @@
       "why": "Instant-speed draw two that eats spare Treasures or a doomed creature."
      },
      {
-      "name": "Crime Novelist",
-      "qty": 1,
-      "sid": "14a5cd7c-b0b1-4ffa-a806-bb0e73baffad",
-      "role": "ramp",
-      "why": "Every Treasure we sacrifice adds an extra red mana and grows it, so Mahadi's Treasures count double."
-     },
-     {
       "name": "Dauthi Voidwalker",
       "qty": 1,
       "sid": "3573b9a2-7911-475c-8ae7-25bd0dbb7159",
@@ -3579,6 +3572,13 @@
       "sid": "76995067-81a3-41c5-bc95-bfa5a953700d",
       "role": "other",
       "why": "Turns every nontoken death into a deathtouch Rat."
+     },
+     {
+      "name": "Ornithopter of Paradise",
+      "qty": 1,
+      "sid": "35e7c881-23a9-4703-b29f-a9e7a600e9e4",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Pitiless Plunderer",
