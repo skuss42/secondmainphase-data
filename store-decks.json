@@ -3441,13 +3441,6 @@
       "why": "Kills a creature or an enchantment, a rare answer in these colours."
      },
      {
-      "name": "Fell the Profane // Fell Mire",
-      "qty": 1,
-      "sid": "a3cb782d-c459-468d-9779-9b5669abc337",
-      "role": "land",
-      "why": ""
-     },
-     {
       "name": "Fellwar Stone",
       "qty": 1,
       "sid": "e99c4fec-eb21-4288-a12f-1c58c4946bae",
@@ -3712,6 +3705,13 @@
       "sid": "52f50818-aede-4667-883a-e0339d86d870",
       "role": "land",
       "why": "Dual land with a scry to smooth draws."
+     },
+     {
+      "name": "Terminate",
+      "qty": 1,
+      "sid": "379ffc67-4142-4ead-a871-0f851523745e",
+      "role": "removal",
+      "why": "Clean two-mana creature kill at instant speed."
      },
      {
       "name": "Terramorphic Expanse",
