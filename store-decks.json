@@ -2538,7 +2538,7 @@
    "commander_sid": "e07b8142-6a49-46e7-b862-41f89a59b894",
    "bracket": "2",
    "price": "52.99",
-   "status": "available",
+   "status": "being_rebuilt",
    "sold": 0
   },
   {
@@ -3329,13 +3329,6 @@
       "why": "Red's answer to anything, including enchantments."
      },
      {
-      "name": "Charcoal Diamond",
-      "qty": 1,
-      "sid": "3d99f4cd-7f6d-4f1a-a1d9-f8c3b6645038",
-      "role": "ramp",
-      "why": "Simple black ramp rock."
-     },
-     {
       "name": "Command Tower",
       "qty": 1,
       "sid": "952cb8cb-633c-468f-8ef5-54ff91ddfb22",
@@ -3705,6 +3698,13 @@
       "sid": "26abe2af-0eca-4fae-8270-aa7b5da29855",
       "role": "land",
       "why": "Untapped dual as soon as we control a Swamp."
+     },
+     {
+      "name": "Talisman of Indulgence",
+      "qty": 1,
+      "sid": "36bd614f-ab3b-4ad1-ab5c-a7ca0a641f32",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Temple of Malice",
@@ -4770,6 +4770,13 @@
       "why": ""
      },
      {
+      "name": "Sai, Master Thopterist",
+      "qty": 1,
+      "sid": "a1091e0e-a179-4241-8be0-ea92d86f4c08",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Sculpting Steel",
       "qty": 1,
       "sid": "7752f944-9e03-4604-b330-0c0aeee2d627",
@@ -4845,13 +4852,6 @@
       "sid": "60057719-f597-4f2e-a75c-663f98a08573",
       "role": "land",
       "why": "Taps for any colour once you have an artifact."
-     },
-     {
-      "name": "Sram, Senior Edificer",
-      "qty": 1,
-      "sid": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207",
-      "role": "draw",
-      "why": "Draws a card for every Vehicle and Equipment you cast."
      },
      {
       "name": "Steel Overseer",
