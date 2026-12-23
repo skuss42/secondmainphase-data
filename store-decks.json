@@ -4427,13 +4427,6 @@
     "primer_md": "# Tails' Sky Garage\n\n**Commander:** Miles \"Tails\" Prower (White/Blue)\n\n## The Idea\nTails turns every Vehicle into an air force. When a Vehicle enters, you **draw a card** if it flies. If it doesn't fly, it gets a **flying counter**. Build a garage, crew it up and fly over everyone.\n\n## How the Deck Wins\n1. **Turns 1-3:** Play rocks like Sol Ring and Arcane Signet, cheap Vehicles like Smuggler's Copter and Sky Skiff, and crew members.\n2. **Turns 4-6:** Land Tails (ideally with flash at an opponent's end step), then add Vehicles. Kotori, Pilot Prodigy gives every Vehicle crew 2. Sram, Senior Edificer and Tails keep cards flowing.\n3. **Late game:** The Prydwen, Steel Flagship, Brotherhood Vertibird and a sky full of flying-countered Vehicles close the game.\n\n## Key Cards\n- **Smuggler's Copter:** cheap flyer that loots.\n- **Peacewalker Colossus:** animates other Vehicles without crew.\n- **Surgehacker Mech:** removal that gets stronger with each Vehicle you control.\n- **Sculpting Steel / Ghostly Flicker / Sun Titan:** extra Tails triggers.\n\n## Sweepers Are Your Friend\nSupreme Verdict, Austere Command and Time Wipe destroy creatures. An uncrewed Vehicle is just an artifact, so your fleet survives. Time Wipe even returns Tails to your hand first.\n\n## Removal and Protection\nSwords to Plowshares, Get Lost, Dispatch and Banishing Light handle threats. Lightning Greaves, Swiftfoot Boots and Padeem, Consul of Innovation keep your engine running.\n\n## Upgrades\nShorikai, Genesis Engine, Skysovereign, Consul Flagship, Reckoner Bankbuster, Weatherlight and Mech Hangar.",
     "cards": [
      {
-      "name": "Academy Manufactor",
-      "qty": 1,
-      "sid": "76480f4d-ad6d-4ed6-82c6-fa12abc22557",
-      "role": "other",
-      "why": ""
-     },
-     {
       "name": "Aerial Surveyor",
       "qty": 1,
       "sid": "7c474f31-336d-44df-a7da-27aefd220e22",
@@ -4635,6 +4628,13 @@
       "sid": "fea6c1c8-eff9-4b66-b96d-e23016f0bb62",
       "role": "crew",
       "why": "Top pick for this deck. Every Vehicle gets crew 2, and an artifact creature gets lifelink and vigilance each combat."
+     },
+     {
+      "name": "Ledger Shredder",
+      "qty": 1,
+      "sid": "7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Lightning Greaves",
