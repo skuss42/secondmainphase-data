@@ -5081,10 +5081,24 @@
       "why": "Cheap legend and a way to sacrifice a creature in response to removal."
      },
      {
+      "name": "Blitzball",
+      "qty": 1,
+      "sid": "92f4ad73-42bf-45c0-8bb6-0b44043c81ef",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Blood Artist",
       "qty": 1,
       "sid": "b5275d76-2947-4219-be21-614c7421614a",
       "role": "other",
+      "why": ""
+     },
+     {
+      "name": "Bojuka Bog",
+      "qty": 1,
+      "sid": "55b5b094-9d2d-4d96-b90c-78fecdae725a",
+      "role": "land",
       "why": ""
      },
      {
@@ -5151,13 +5165,6 @@
       "why": "Cheap white-and-black answer to big threats; triggers both of Ardbert's abilities."
      },
      {
-      "name": "Dire Tactics",
-      "qty": 1,
-      "sid": "e0e3974e-3753-4f25-8930-6d96b40332ce",
-      "role": "removal",
-      "why": "Two-mana creature exile; we run plenty of Humans to dodge the drawback."
-     },
-     {
       "name": "Elas il-Kor, Sadistic Pilgrim",
       "qty": 1,
       "sid": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019",
@@ -5177,6 +5184,13 @@
       "sid": "a54b6832-9990-4144-99ef-990a9ad4c081",
       "role": "land",
       "why": "Usually makes both colours."
+     },
+     {
+      "name": "Feast of the Victorious Dead",
+      "qty": 1,
+      "sid": "8a90d613-a327-4dc7-b0c1-0003fe0171ef",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Felisa, Fang of Silverquill",
@@ -5233,13 +5247,6 @@
       "sid": "a3cb14f9-343c-4672-b4ee-db7f1d1a98ff",
       "role": "draw / anthem",
       "why": "Huge buff for a board of legends and digs for more."
-     },
-     {
-      "name": "Honor-Worn Shaku",
-      "qty": 1,
-      "sid": "3c308e5c-40f1-4100-8f7b-8529bbbfcfb4",
-      "role": "ramp",
-      "why": "Untaps by tapping a legendary permanent, which we have plenty of."
      },
      {
       "name": "Insatiable Avarice",
@@ -5445,13 +5452,6 @@
       "why": "Cheap legend that removes opposing hexproof and indestructible so our removal lands."
      },
      {
-      "name": "Shineshadow Snarl",
-      "qty": 1,
-      "sid": "84a46ebf-6938-4100-8f5f-0605ad2be4fc",
-      "role": "land",
-      "why": "Usually untapped dual."
-     },
-     {
       "name": "Sign in Blood",
       "qty": 1,
       "sid": "1975ed97-acb8-4bb6-804a-e5da725d876e",
@@ -5557,6 +5557,13 @@
       "why": "Adds counters and can return countered creatures to hand when they die."
      },
      {
+      "name": "Unmake",
+      "qty": 1,
+      "sid": "6d0dea1b-43dc-4e76-aabd-f12e121a78af",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Urza's Ruinous Blast",
       "qty": 1,
       "sid": "b918993f-2a6c-490d-b639-224f15303630",
@@ -5597,13 +5604,6 @@
       "sid": "ef1f727a-79d3-42a6-aa20-fa55499a4979",
       "role": "ramp",
       "why": "Fetches a basic to the battlefield."
-     },
-     {
-      "name": "We Ride at Dawn",
-      "qty": 1,
-      "sid": "fd95daa3-c1f6-4f4c-8dde-ad5a50bfea00",
-      "role": "enabler",
-      "why": "Convoke lets our legends cast more legends quickly."
      },
      {
       "name": "Zack Fair",
