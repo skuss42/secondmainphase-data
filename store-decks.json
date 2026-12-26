@@ -1114,13 +1114,6 @@
       "why": "Keeps every card Deadly Embrace and Decree draw."
      },
      {
-      "name": "Relm's Sketching",
-      "qty": 1,
-      "sid": "6aedac12-3714-4a81-bd4d-1d2555c66f78",
-      "role": "synergy",
-      "why": "Copies Ravenous Chupacabra, Archfiend of Depravity or an opponent's best creature."
-     },
-     {
       "name": "Retrieve the Esper",
       "qty": 1,
       "sid": "ebd733f0-8883-434a-b36c-ef76b091fe8e",
@@ -1322,6 +1315,13 @@
       "sid": "f482fe5c-1ff5-46f8-befa-b84deaa29f45",
       "role": "land",
       "why": "Untapped black source."
+     },
+     {
+      "name": "Vayne's Treachery",
+      "qty": 1,
+      "sid": "6de6d23b-7d42-41c1-be1c-010fe43ee586",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Vincent's Limit Break",
@@ -5074,13 +5074,6 @@
       "why": "Most-played card for this commander. Gives every other legend +2/+2 and brings deathtouch and lifelink."
      },
      {
-      "name": "Bartolom\u00e9 del Presidio",
-      "qty": 1,
-      "sid": "690ccdc7-6c43-4902-9d11-2f07b7a36b11",
-      "role": "creature",
-      "why": "Cheap legend and a way to sacrifice a creature in response to removal."
-     },
-     {
       "name": "Blitzball",
       "qty": 1,
       "sid": "92f4ad73-42bf-45c0-8bb6-0b44043c81ef",
@@ -5387,6 +5380,13 @@
       "sid": "7a1cc51f-91bc-4c0a-8fee-84eef1479cd8",
       "role": "draw",
       "why": "Steady extra card every turn."
+     },
+     {
+      "name": "Pitiless Plunderer",
+      "qty": 1,
+      "sid": "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Plains",
