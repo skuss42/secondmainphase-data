@@ -3979,6 +3979,13 @@
       "why": "One-mana dig that can be cast twice."
      },
      {
+      "name": "Fellwar Stone",
+      "qty": 1,
+      "sid": "bc99f300-29c0-44e7-9560-7bbd1dda7556",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Fiery Confluence",
       "qty": 1,
       "sid": "b35459f8-2231-4b89-a222-45e94d1b01d9",
@@ -4201,13 +4208,6 @@
       "sid": "51f8c63e-8778-43c5-9093-f419442295cf",
       "role": "draw",
       "why": "Steady card advantage, or pings when tokens die."
-     },
-     {
-      "name": "Patchwork Banner",
-      "qty": 1,
-      "sid": "537ea7e7-e8e8-4736-bdd9-1085f1a7c259",
-      "role": "other",
-      "why": ""
      },
      {
       "name": "Path of Ancestry",
