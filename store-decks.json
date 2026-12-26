@@ -4567,13 +4567,6 @@
       "why": "Every artifact costs one less."
      },
      {
-      "name": "Generous Gift",
-      "qty": 1,
-      "sid": "18c2efbd-fac9-471b-98e2-a162704b193c",
-      "role": "removal",
-      "why": "Instant answer to any permanent."
-     },
-     {
       "name": "Get Lost",
       "qty": 1,
       "sid": "522aa72b-2b8c-484c-872b-f082101cee35",
@@ -4586,6 +4579,13 @@
       "sid": "9f303a30-e3d9-4b31-aa67-608a627fc6ff",
       "role": "land",
       "why": "Checkland dual."
+     },
+     {
+      "name": "Hydroblast",
+      "qty": 1,
+      "sid": "4c9c9b16-5567-4473-95e6-622292f77336",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Inspiring Overseer",
