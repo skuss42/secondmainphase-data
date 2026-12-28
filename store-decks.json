@@ -3623,6 +3623,13 @@
       "why": "Pushes a big Syr Konrad or Butcher through blockers late."
      },
      {
+      "name": "Saw in Half",
+      "qty": 1,
+      "sid": "05e6a7bc-a35a-4e68-99a0-be264553b5de",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Shadowblood Ridge",
       "qty": 1,
       "sid": "5bf29166-4314-4464-a810-9c7487e98107",
@@ -3705,13 +3712,6 @@
       "sid": "52f50818-aede-4667-883a-e0339d86d870",
       "role": "land",
       "why": "Dual land with a scry to smooth draws."
-     },
-     {
-      "name": "Terminate",
-      "qty": 1,
-      "sid": "379ffc67-4142-4ead-a871-0f851523745e",
-      "role": "removal",
-      "why": "Clean two-mana creature kill at instant speed."
      },
      {
       "name": "Terramorphic Expanse",
