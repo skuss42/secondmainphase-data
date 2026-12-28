@@ -173,13 +173,6 @@
       "why": ""
      },
      {
-      "name": "Eternal Witness",
-      "qty": 1,
-      "sid": "223d3782-f530-4efb-a0fd-088534b4d545",
-      "role": "recursion",
-      "why": "Gets back a key engine or removal spell."
-     },
-     {
       "name": "Evolving Wilds",
       "qty": 1,
       "sid": "a30f5555-2fbe-4c88-9e4f-1f2e81ea6cfd",
@@ -619,6 +612,13 @@
       "sid": "28667c8b-d02c-4e57-a050-1549207b65d1",
       "role": "token maker",
       "why": "Five life now and a Beast token when it leaves."
+     },
+     {
+      "name": "Titania, Protector of Argoth",
+      "qty": 1,
+      "sid": "732c208b-cd9e-48a9-9b9d-aba63066ba53",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Trostani's Judgment",
@@ -3392,13 +3392,6 @@
       "why": "Dual land that is almost always untapped here."
      },
      {
-      "name": "Dread Return",
-      "qty": 1,
-      "sid": "3a548c9b-bdea-4c11-891e-e472fc63ae9b",
-      "role": "other",
-      "why": "Reanimates our best creature, then flashes back by sacrificing three."
-     },
-     {
       "name": "Dreadhorde Invasion",
       "qty": 1,
       "sid": "4b24194c-d312-45d6-ae02-e15fd2025682",
@@ -3775,6 +3768,13 @@
       "sid": "ef1f727a-79d3-42a6-aa20-fa55499a4979",
       "role": "ramp",
       "why": "Puts a basic onto the battlefield and is an artifact to sacrifice afterwards."
+     },
+     {
+      "name": "Will of the Abzan",
+      "qty": 1,
+      "sid": "e7e92b6b-ec63-477b-8a83-18c0e52615cc",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Withering Torment",
