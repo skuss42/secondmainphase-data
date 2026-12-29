@@ -658,7 +658,7 @@
    "commander_sid": "d0825bcd-8cf8-498a-a61e-406f136e1f3f",
    "bracket": "2",
    "price": "69.99",
-   "status": "available",
+   "status": "being_rebuilt",
    "sold": 3
   },
   {
@@ -3166,7 +3166,7 @@
    "commander_sid": "5006eae5-3b77-45ab-a907-f5094b2eaf1f",
    "bracket": "2",
    "price": "63.99",
-   "status": "available",
+   "status": "being_rebuilt",
    "sold": 0
   },
   {
@@ -3909,6 +3909,13 @@
       "why": "Reset button when you fall behind; usually costs one red."
      },
      {
+      "name": "Boneclub Berserker",
+      "qty": 1,
+      "sid": "b3dbbe30-3d6e-46f8-92c1-caee995cba1a",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Burn Bright",
       "qty": 1,
       "sid": "f19b4a80-41e1-4c5f-869a-682f08543f12",
@@ -4138,13 +4145,6 @@
       "sid": "84df41e9-e973-4441-b17f-434517134d46",
       "role": "token maker",
       "why": "Two more early goblins for the mob."
-     },
-     {
-      "name": "Krenko, Tin Street Kingpin",
-      "qty": 1,
-      "sid": "0c7d8714-a0ef-4ae8-909b-60f3319c646c",
-      "role": "token maker",
-      "why": "Second Krenko that builds an army by attacking."
      },
      {
       "name": "Lightning Bolt",
@@ -4490,13 +4490,6 @@
       "why": "Makes Tails bigger and indestructible."
      },
      {
-      "name": "Brotherhood Vertibird",
-      "qty": 1,
-      "sid": "c207c76d-5f10-4fd9-9826-cf0611bfa2d0",
-      "role": "vehicle",
-      "why": "Flying Vehicle that grows with every artifact you control, and this deck has plenty."
-     },
-     {
       "name": "Buried Ruin",
       "qty": 1,
       "sid": "8b3ebfce-47cd-4ebe-bfeb-2cb22a1bd9ec",
@@ -4740,6 +4733,13 @@
       "sid": "d69dd983-757e-4de8-9824-a5123b906c62",
       "role": "land",
       "why": "Dual land that usually enters untapped."
+     },
+     {
+      "name": "Prodigy's Prototype",
+      "qty": 1,
+      "sid": "be046e0a-6509-450b-b34f-29d5a5e3472e",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Rapid Hybridization",
@@ -5123,6 +5123,13 @@
       "why": "Fixes colours and becomes a card when no longer needed."
      },
      {
+      "name": "Dawn's Truce",
+      "qty": 1,
+      "sid": "8f72bfa0-efef-48ce-aff8-d5818ed71ba6",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Daxos, Blessed by the Sun",
       "qty": 1,
       "sid": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63",
@@ -5417,13 +5424,6 @@
       "why": "Any-colour mana that also taps our legends for more."
      },
      {
-      "name": "Restoration Magic",
-      "qty": 1,
-      "sid": "494e68e9-ecba-4482-82bc-207ad59144c1",
-      "role": "protection",
-      "why": "One-mana save for a counter-loaded creature, and a white trigger."
-     },
-     {
       "name": "Rogue's Passage",
       "qty": 1,
       "sid": "58f4384e-9aca-4533-8714-3dcaf709dee3",
@@ -5443,6 +5443,13 @@
       "sid": "3b9edd33-a64e-4526-a89f-edd31ac4b175",
       "role": "land",
       "why": "Dual with a little life."
+     },
+     {
+      "name": "Selfless Spirit",
+      "qty": 1,
+      "sid": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Shay Cormac",
@@ -5604,13 +5611,6 @@
       "sid": "ef1f727a-79d3-42a6-aa20-fa55499a4979",
       "role": "ramp",
       "why": "Fetches a basic to the battlefield."
-     },
-     {
-      "name": "Zack Fair",
-      "qty": 1,
-      "sid": "f21f9161-5945-40da-8da0-446f6a4a1c23",
-      "role": "creature / protection",
-      "why": "One-drop legend that can sacrifice itself to save a bigger creature and hand over its counters."
      }
     ],
     "card_count": 100
