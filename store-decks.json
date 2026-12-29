@@ -82,6 +82,13 @@
       "why": "A wide token attack fills it in one swing, then everything gets +5/+5."
      },
      {
+      "name": "Boromir, Warden of the Tower",
+      "qty": 1,
+      "sid": "f6bc3720-2892-4dda-8f30-079a1ac8e1e2",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Boros Charm",
       "qty": 1,
       "sid": "d4ddf9cc-40a7-4b4f-bb51-b08171453c9a",
@@ -229,11 +236,11 @@
       "why": "A green-white dual that enters untapped if you reveal a basic."
      },
      {
-      "name": "Full Flowering",
+      "name": "Fresh Meat",
       "qty": 1,
-      "sid": "ea2e9f4c-b6b4-4199-93ae-10df75590715",
-      "role": "populate",
-      "why": "A late-game mana sink that copies your best token over and over."
+      "sid": "78bbdc81-d47f-4f0a-b359-c146cc07931d",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Furycalm Snarl",
@@ -516,13 +523,6 @@
       "why": "Makes green and white, the deck's two main colours."
      },
      {
-      "name": "Selfless Spirit",
-      "qty": 1,
-      "sid": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5",
-      "role": "protection",
-      "why": "Sacrifice it to make your board indestructible against a sweeper."
-     },
-     {
       "name": "Shamanic Revelation",
       "qty": 1,
       "sid": "dba0f546-e6b1-42fc-a041-7908b9480f70",
@@ -658,7 +658,7 @@
    "commander_sid": "d0825bcd-8cf8-498a-a61e-406f136e1f3f",
    "bracket": "2",
    "price": "69.99",
-   "status": "being_rebuilt",
+   "status": "available",
    "sold": 3
   },
   {
@@ -2800,13 +2800,6 @@
       "why": "Two-mana rock that almost always taps for black or red in multiplayer."
      },
      {
-      "name": "Fiery Confluence",
-      "qty": 1,
-      "sid": "b35459f8-2231-4b89-a222-45e94d1b01d9",
-      "role": "sweeper",
-      "why": "Wipes small creatures, smashes artifacts or burns opponents, as needed."
-     },
-     {
       "name": "Fleshbag Marauder",
       "qty": 1,
       "sid": "9eb8ea7b-dfac-47bf-b608-efd54e4fe0f1",
@@ -2847,6 +2840,13 @@
       "sid": "4f95ad5d-d0c7-4a65-9e46-1d33abbf77aa",
       "role": "other",
       "why": "Extra cheap instant creature removal."
+     },
+     {
+      "name": "Greedy Freebooter",
+      "qty": 1,
+      "sid": "692fe4e8-13b4-4bec-938e-a8073a7fbd71",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "High Market",
@@ -3087,6 +3087,13 @@
       "why": "Three mana from one rock, which helps cast Fling, Blackblade equips and big turns together."
      },
      {
+      "name": "Toxic Deluge",
+      "qty": 1,
+      "sid": "de5afccc-8d42-4bd6-b068-b9ea2361655e",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Tragic Slip",
       "qty": 1,
       "sid": "92085347-6fdd-429c-9ed4-1548cc44d191",
@@ -3113,13 +3120,6 @@
       "sid": "bae6a5fb-39f5-4cf8-85f7-661cb4570507",
       "role": "other",
       "why": ""
-     },
-     {
-      "name": "Vengeful Bloodwitch",
-      "qty": 1,
-      "sid": "bd0c12dd-f138-45c0-9614-d83a1d8e8399",
-      "role": "other",
-      "why": "Two-mana drainer that triggers on its own death too."
      },
      {
       "name": "Victimize",
@@ -3166,7 +3166,7 @@
    "commander_sid": "5006eae5-3b77-45ab-a907-f5094b2eaf1f",
    "bracket": "2",
    "price": "63.99",
-   "status": "being_rebuilt",
+   "status": "available",
    "sold": 0
   },
   {
