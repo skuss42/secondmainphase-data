@@ -4686,6 +4686,13 @@
       "why": "Free flying artifact for metalcraft and Vertibird."
      },
      {
+      "name": "Ossification",
+      "qty": 1,
+      "sid": "0da03224-c1af-438f-96c2-b0e41e1070b7",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Padeem, Consul of Innovation",
       "qty": 1,
       "sid": "0cb2569f-d4ea-47f8-b9ba-5436400c7e2e",
@@ -4936,13 +4943,6 @@
       "sid": "62c59475-6f15-48d2-b105-f49901f20d44",
       "role": "sweeper",
       "why": "Saves Tails to your hand, wipes everything else, and you can flash Tails back in."
-     },
-     {
-      "name": "Touch the Spirit Realm",
-      "qty": 1,
-      "sid": "e16ab44e-4257-4c0c-b705-8ac1e9c1d835",
-      "role": "removal",
-      "why": "Exiles a creature or artifact, or can be channelled as a blink trick."
      },
      {
       "name": "Tranquil Cove",
@@ -5487,13 +5487,6 @@
       "why": "Fastest mana in the format."
      },
      {
-      "name": "Soul's Attendant",
-      "qty": 1,
-      "sid": "3223c0ac-cc22-4886-8919-11273b477cc7",
-      "role": "creature / lifegain",
-      "why": "One-drop that gains life whenever a creature enters, feeding Haliya and Starscape Cleric."
-     },
-     {
       "name": "Starscape Cleric",
       "qty": 1,
       "sid": "5379a77e-4b98-4abc-b967-fbc76bb85fc6",
@@ -5611,6 +5604,13 @@
       "sid": "ef1f727a-79d3-42a6-aa20-fa55499a4979",
       "role": "ramp",
       "why": "Fetches a basic to the battlefield."
+     },
+     {
+      "name": "Zulaport Cutthroat",
+      "qty": 1,
+      "sid": "c43609fb-3cee-44e0-98d0-3ecaba1d5767",
+      "role": "other",
+      "why": ""
      }
     ],
     "card_count": 100
