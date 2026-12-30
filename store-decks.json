@@ -3483,13 +3483,6 @@
       "why": "Two-mana instant creature kill with no restrictions."
      },
      {
-      "name": "Juri, Master of the Revue",
-      "qty": 1,
-      "sid": "5006eae5-3b77-45ab-a907-f5094b2eaf1f",
-      "role": "other",
-      "why": "Grows every time we sacrifice a creature or Treasure, then hits something when it dies."
-     },
-     {
       "name": "Lightning Greaves",
       "qty": 1,
       "sid": "08005be9-fbf4-43e6-a742-b1fb8196c4a5",
@@ -3607,6 +3600,13 @@
       "sid": "28e84b1b-1c05-4e1b-93b8-9cc2ca73509d",
       "role": "other",
       "why": "Fodder that keeps coming back from the graveyard."
+     },
+     {
+      "name": "Reckless Fireweaver",
+      "qty": 1,
+      "sid": "63ffac51-62c4-4170-85b3-a43d7cfae7d7",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Rogue's Passage",
@@ -3800,7 +3800,7 @@
    "commander_sid": "fc4dad0e-4a4e-4898-a786-efcbceb4d70b",
    "bracket": "2",
    "price": "45.99",
-   "status": "being_rebuilt",
+   "status": "available",
    "sold": 0
   },
   {
