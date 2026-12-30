@@ -2604,13 +2604,6 @@
       "why": "Kills a small creature or an artifact."
      },
      {
-      "name": "Academy Manufactor",
-      "qty": 1,
-      "sid": "76480f4d-ad6d-4ed6-82c6-fa12abc22557",
-      "role": "other",
-      "why": ""
-     },
-     {
       "name": "Accursed Marauder",
       "qty": 1,
       "sid": "5da14d86-0780-4821-a799-96f64b377df4",
@@ -2644,6 +2637,13 @@
       "sid": "2dd354dd-939e-4b1a-8ed6-fe89a7fd64bf",
       "role": "other",
       "why": "Every creature you lose drains each opponent."
+     },
+     {
+      "name": "Big Score",
+      "qty": 1,
+      "sid": "3383a939-4ab3-4546-9995-6c65cd3f4441",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Blackblade Reforged",
@@ -2681,6 +2681,13 @@
       "why": "Dual land with a little life."
      },
      {
+      "name": "Body Dropper",
+      "qty": 1,
+      "sid": "0fcb6d47-dccb-4b69-aed4-7a6215857606",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Bone Shards",
       "qty": 1,
       "sid": "1ee98955-4c47-4d45-9377-608dfa755337",
@@ -2695,11 +2702,11 @@
       "why": "Trade a spare body for their best creature and grow Juri."
      },
      {
-      "name": "Brass's Bounty",
+      "name": "Bulk Up",
       "qty": 1,
-      "sid": "571797ef-1e44-4b1c-9c88-3d4c60358175",
+      "sid": "977dcc50-da10-4281-b522-9240c1204f5d",
       "role": "other",
-      "why": "Late-game burst of Treasures, each one a Juri counter when spent."
+      "why": ""
      },
      {
       "name": "Burnished Hart",
@@ -2728,13 +2735,6 @@
       "sid": "c3f1f41e-98fc-4f6b-b287-c8899dff8ab0",
       "role": "draw",
       "why": "Sacrifice an artifact or creature at instant speed and refill."
-     },
-     {
-      "name": "Deadly Dispute",
-      "qty": 1,
-      "sid": "ed01650e-4eb5-4884-9cc6-947b0e20dd3c",
-      "role": "draw",
-      "why": "Draws two and leaves a Treasure you can sacrifice again later."
      },
      {
       "name": "Dismember",
@@ -3800,7 +3800,7 @@
    "commander_sid": "fc4dad0e-4a4e-4898-a786-efcbceb4d70b",
    "bracket": "2",
    "price": "45.99",
-   "status": "available",
+   "status": "being_rebuilt",
    "sold": 0
   },
   {
@@ -5102,13 +5102,6 @@
       "why": "Untapped dual."
      },
      {
-      "name": "Champion's Helm",
-      "qty": 1,
-      "sid": "a207957a-16e4-4830-a101-39bcd4a46e61",
-      "role": "protection",
-      "why": "Gives a legend +2/+2 and hexproof."
-     },
-     {
       "name": "Command Tower",
       "qty": 1,
       "sid": "952cb8cb-633c-468f-8ef5-54ff91ddfb22",
@@ -5121,6 +5114,13 @@
       "sid": "1c1fda5d-f519-4b27-9fc6-1a617d0fc79b",
       "role": "ramp / draw",
       "why": "Fixes colours and becomes a card when no longer needed."
+     },
+     {
+      "name": "Darksteel Plate",
+      "qty": 1,
+      "sid": "3f99fb1e-99a6-4c83-98eb-7bff23996a7f",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Dawn's Truce",
@@ -5317,6 +5317,13 @@
       "sid": "ad881aa0-decc-447b-8c8a-983546a9a55a",
       "role": "ramp / draw",
       "why": "Ramps early and cashes in for a card later."
+     },
+     {
+      "name": "Mirkwood Bats",
+      "qty": 1,
+      "sid": "15f035df-784a-4dc8-b7f5-77139a4e6e99",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Monumental Henge",
@@ -5534,13 +5541,6 @@
       "sid": "bba526f9-fbe5-4922-a209-8b381653420e",
       "role": "land",
       "why": "Dual with scry."
-     },
-     {
-      "name": "Teshar, Ancestor's Apostle",
-      "qty": 1,
-      "sid": "0ec9ef7c-88de-4346-a8f9-44beda59fa68",
-      "role": "creature / recursion",
-      "why": "Every legendary or artifact spell brings back a cheap creature from the graveyard."
      },
      {
       "name": "Teysa, Opulent Oligarch",
