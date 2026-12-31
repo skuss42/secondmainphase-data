@@ -1650,13 +1650,6 @@
       "why": ""
      },
      {
-      "name": "Imperious Perfect",
-      "qty": 1,
-      "sid": "4ef8940a-d1d9-460e-9949-89bb30f9e6d6",
-      "role": "Token engine",
-      "why": "One green mana for two Elf Warriors each turn."
-     },
-     {
       "name": "Incubation // Incongruity",
       "qty": 1,
       "sid": "099b1265-11a5-48e2-9529-24fa3ea46377",
@@ -1942,6 +1935,13 @@
       "sid": "12f00434-b616-48d2-a486-0fc17a0ccce4",
       "role": "Land",
       "why": "Dual land with a scry."
+     },
+     {
+      "name": "Terastodon",
+      "qty": 1,
+      "sid": "63195796-197e-47ec-85f0-d4ec0065f6e6",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Theoretical Duplication",
@@ -3413,13 +3413,6 @@
       "why": ""
      },
      {
-      "name": "Eviscerator's Insight",
-      "qty": 1,
-      "sid": "b00573bd-5bbb-4531-a0bb-a40f62b92b88",
-      "role": "draw",
-      "why": "Draw two now and again later with flashback, feeding off Treasures."
-     },
-     {
       "name": "Evolving Wilds",
       "qty": 1,
       "sid": "62209251-4118-4843-895b-46afb7284c75",
@@ -3628,6 +3621,13 @@
       "sid": "5bf29166-4314-4464-a810-9c7487e98107",
       "role": "land",
       "why": "Filters mana into both colours for double-pip turns."
+     },
+     {
+      "name": "Sign in Blood",
+      "qty": 1,
+      "sid": "b89d9372-8682-4a61-a003-8bccfbb6cbb4",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Slum Reaper",
