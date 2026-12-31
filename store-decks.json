@@ -4434,6 +4434,13 @@
       "why": "Flying Vehicle that draws a card off Tails and catches up on lands when it attacks."
      },
      {
+      "name": "Alhammarret's Archive",
+      "qty": 1,
+      "sid": "4f4187f1-05bd-4db6-a2e7-d677eff588ee",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Ancient Den",
       "qty": 1,
       "sid": "0a508907-a127-45cd-898a-e936bc08391f",
@@ -4504,18 +4511,18 @@
       "why": "Makes Vehicles cheaper and returns dead Vehicles to your hand."
      },
      {
+      "name": "Colossal Plow",
+      "qty": 1,
+      "sid": "53b1bbce-db5b-41a5-ab0a-22c3cd4cfd8e",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Command Tower",
       "qty": 1,
       "sid": "952cb8cb-633c-468f-8ef5-54ff91ddfb22",
       "role": "land",
       "why": "Untapped dual-colour land."
-     },
-     {
-      "name": "Cultivator's Caravan",
-      "qty": 1,
-      "sid": "c7bddb42-b754-4121-8ff7-e4e50df2eac6",
-      "role": "ramp",
-      "why": "Mana rock that later becomes a 5/5. Tails gives it a flying counter."
      },
      {
       "name": "Dispatch",
@@ -4826,13 +4833,6 @@
       "why": "Filter land for both colours."
      },
      {
-      "name": "Smuggler's Copter",
-      "qty": 1,
-      "sid": "2680ed41-da35-475a-9d80-ae2f4686feed",
-      "role": "vehicle",
-      "why": "Cheap flyer with crew 1. Draws off Tails and loots every time it attacks or blocks."
-     },
-     {
       "name": "Sol Ring",
       "qty": 1,
       "sid": "8fb860f9-3729-436e-adfb-c98c2a389d5d",
@@ -4917,13 +4917,6 @@
       "why": "Dual land with scry."
      },
      {
-      "name": "The Indomitable",
-      "qty": 1,
-      "sid": "e6456329-b521-474b-bfb5-bfcd7e52b5f8",
-      "role": "draw",
-      "why": "Draws whenever your creatures connect, and can be recast from the graveyard."
-     },
-     {
       "name": "The Prydwen, Steel Flagship",
       "qty": 1,
       "sid": "9c0a8eda-bfeb-4fd9-9e41-12fce02883d8",
@@ -4962,6 +4955,13 @@
       "name": "Vedalken Engineer",
       "qty": 1,
       "sid": "2c3bbbe9-91a3-4da5-a1b4-6aed4bd684de",
+      "role": "other",
+      "why": ""
+     },
+     {
+      "name": "Weatherlight",
+      "qty": 1,
+      "sid": "c86cf087-c50a-487a-bc1a-eee5410f14d9",
       "role": "other",
       "why": ""
      },
