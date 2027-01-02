@@ -5165,13 +5165,6 @@
       "why": "Cheap white-and-black answer to big threats; triggers both of Ardbert's abilities."
      },
      {
-      "name": "Elas il-Kor, Sadistic Pilgrim",
-      "qty": 1,
-      "sid": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019",
-      "role": "other",
-      "why": ""
-     },
-     {
       "name": "Elena, Turk Recruit",
       "qty": 1,
       "sid": "d16553a3-65c3-4dec-af92-123d1e5dce10",
@@ -5214,6 +5207,13 @@
       "why": "Filters into double white or black."
      },
      {
+      "name": "Foundry Inspector",
+      "qty": 1,
+      "sid": "16debeb1-fb2b-4172-b6da-726416d4fb38",
+      "role": "other",
+      "why": ""
+     },
+     {
       "name": "Fracture",
       "qty": 1,
       "sid": "a11224f8-06ea-4ec3-85e6-d5c8d906840c",
@@ -5233,6 +5233,13 @@
       "sid": "4f95ad5d-d0c7-4a65-9e46-1d33abbf77aa",
       "role": "removal",
       "why": "Cheap instant creature kill."
+     },
+     {
+      "name": "Gray Merchant of Asphodel",
+      "qty": 1,
+      "sid": "00d001d0-fd29-4b7c-9d0e-9131b995f910",
+      "role": "other",
+      "why": ""
      },
      {
       "name": "Great Hall of the Citadel",
@@ -5317,13 +5324,6 @@
       "sid": "ad881aa0-decc-447b-8c8a-983546a9a55a",
       "role": "ramp / draw",
       "why": "Ramps early and cashes in for a card later."
-     },
-     {
-      "name": "Mirkwood Bats",
-      "qty": 1,
-      "sid": "15f035df-784a-4dc8-b7f5-77139a4e6e99",
-      "role": "other",
-      "why": ""
      },
      {
       "name": "Monumental Henge",
