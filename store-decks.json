@@ -341,13 +341,6 @@
       "why": "Every token gets bigger and gains vigilance, so you can attack and still defend."
      },
      {
-      "name": "Jungle Shrine",
-      "qty": 1,
-      "sid": "cf5f5ffc-fad0-4f7b-b2a3-cc10ca445d40",
-      "role": "land",
-      "why": "A tri-colour land that fixes everything."
-     },
-     {
       "name": "Krosan Verge",
       "qty": 1,
       "sid": "ea793198-7768-4844-98d2-cc6fba11a32d",
@@ -577,6 +570,13 @@
       "sid": "14d5048e-cb76-48c4-8a95-70dcc14775f6",
       "role": "removal",
       "why": "Breaks an artifact or enchantment and makes a token as a bonus."
+     },
+     {
+      "name": "Sungrass Prairie",
+      "qty": 1,
+      "sid": "841f369e-6532-469c-8565-78094b33a3d9",
+      "role": "land",
+      "why": ""
      },
      {
       "name": "Sunpetal Grove",
@@ -1454,6 +1454,13 @@
       "why": "Turns a wide board of tokens into a lethal attack."
      },
      {
+      "name": "Blighted Woodland",
+      "qty": 1,
+      "sid": "94e0ad38-31b3-46ba-9999-9b6ff57906ae",
+      "role": "land",
+      "why": ""
+     },
+     {
       "name": "Coiling Oracle",
       "qty": 1,
       "sid": "487ec3a9-416f-4370-a8e2-996b982dfc96",
@@ -1900,13 +1907,6 @@
       "sid": "4dc3b49e-3674-494c-bdea-4374cefd10f4",
       "role": "Protection",
       "why": "One-mana hexproof to save the twins from removal."
-     },
-     {
-      "name": "Simic Growth Chamber",
-      "qty": 1,
-      "sid": "27ba2a33-a9f2-414c-889b-d80b175bec92",
-      "role": "Land / Ramp",
-      "why": "Two mana from one land drop."
      },
      {
       "name": "Simic Signet",
